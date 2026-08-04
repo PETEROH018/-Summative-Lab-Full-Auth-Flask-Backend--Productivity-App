@@ -16,4 +16,4 @@ class Note_Schema(SQLAlchemyAutoSchema):
         load_instance = True
         sqla_session = db.session
 
-    user = fields.Nested("User_Schema", exclude=('notes'))
+    user = fields.Nested("User_Schema", exclude=('notes',))

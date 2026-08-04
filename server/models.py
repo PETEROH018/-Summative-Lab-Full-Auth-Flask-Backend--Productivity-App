@@ -1,12 +1,12 @@
-from config import db,bcrypt
+from config import *
 from sqlalchemy.ext.hybrid import hybrid_property
 
 class User(db.Model):
     __tablename__ = 'users'
 
     id = db.Column(db.Integer, primary_key=True)
-    username = db.Column(db.String)
-    _password_hash = db.Column(db.String)
+    username = db.Column(db.String,nullable=False)
+    _password_hash = db.Column(db.String,nullable=False)
 
     notes = db.relationship('Note', back_populates='user', cascade= 'all, delete-orphan')
 
@@ -32,6 +32,7 @@ class Note(db.Model):
     id = db.Column(db.Integer, primary_key=True)
     title = db.Column(db.String(20), nullable=False)
     content = db.Column(db.String(150), nullable=False)
+    date_created = db.Column(db.Text, nullable=False)
     user_id = db.Column(db.Integer(), db.ForeignKey('users.id'), nullable=False)
 
     user = db.relationship('User', back_populates='notes')
