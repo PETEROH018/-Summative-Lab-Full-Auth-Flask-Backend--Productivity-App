@@ -1,0 +1,12 @@
+flask
+flask-sqlalchemy
+Werkzeug
+marshmallow
+faker
+flask-migrate
+flask-restful
+importlib-metadata
+importlib-resources
+pytest
+flask-bcrypt
+flask-jwt-extended
