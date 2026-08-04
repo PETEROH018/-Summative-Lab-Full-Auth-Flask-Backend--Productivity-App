@@ -104,7 +104,7 @@ class Single_Note(Resource):
 
 api.add_resource(Signup, '/signup', endpoint='signup')
 api.add_resource(Login, '/login', endpoint='login')
-api.add_resource(CheckUser, '/check_user', endpoint='check_user')
+api.add_resource(CheckUser, '/me', endpoint='me')
 api.add_resource(Notes, '/notes', endpoint='note')
 api.add_resource(Single_Note, '/notes/<id>', endpoint='single_note')
 
