@@ -108,4 +108,7 @@ api.add_resource(CheckUser, '/me', endpoint='me')
 api.add_resource(Notes, '/notes', endpoint='note')
 api.add_resource(Single_Note, '/notes/<id>', endpoint='single_note')
 
+if __name__ == '__main__':
+    app.run(debug=True,port=5555)
+
 
